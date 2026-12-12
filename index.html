@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WDF Assignment 1 261206</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+<script src="script.js" defer> </script> 
+</head>
+<body>
+
+  <header class="hero-section">
+    <nav class="hero-navigation">
+      <a class="hero-logo" href="#">UM</a>
+      <ul class="hero-navigation-menu">
+        <li><a class="hero-navigation-inner" href="#">Home</a></li>
+        <li><a class="hero-navigation-inner" href="#about">About UM</a></li>
+        <li><a class="hero-navigation-inner" href="#projects">My Projects</a></li>
+        <li><a class="hero-navigation-inner" href="#contacts">Contact Me</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about" class="about-section">
+      <h1>Welcome to My Web Foundation first assignment project</h1>
+      <p>This is a simple web page for my first assignment in the Web Foundation course.</p>
+    </section>
+
+    <section id="projects" class="projects-section">
+      <h2>UM Projects</h2>
+      <label for="project-search">Search projects</label>
+      <input type="search" id="project-search" placeholder="Search by title or description">
+      <div class="projects-grid" id="projects-container"></div>
+    </section>
+
+    <section id="contacts" class="contact-section">
+      <h2>Contact Me</h2>
+      <form class="contact-form">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="subject">Subject:</label>
+        <select id="subject" name="subject" required>
+          <option value="">Select a subject</option>
+          <option value="web-development">Web Development</option>
+          <option value="digital-marketing">Digital Marketing</option>
+          <option value="video-editing">Video Editing</option>
+        </select>
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" required></textarea>
+
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+
+
+  </main>
+
+
+  
+</body>
+</html>
